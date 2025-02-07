@@ -54,7 +54,7 @@ main(master)
 ```
 feature/123-login 
 hotfix/128-password-bug  
- release/1.0.0
+release/1.0.0
 ```
 
 <br>
