@@ -11,7 +11,16 @@
 main(master) - release - develop - feature 브랜치 전략을 사용합니다.
 
 ```
-main(master) ├── release (배포 후보) │ ├── hotfix/128-password-bug │ └── hotfix/129-api-timeout ├── develop │ ├── feature/123-login │ ├── feature/124-signup │ ├── feature/125-my-page │ └── feature/126-order
+main(master)
+    ├── release
+    │    ├── hotfix/128-password-bug
+    │    └── hotfix/129-api-timeout
+    ├── develop
+    │    ├── feature/123-login
+    │    ├── feature/124-signup
+    │    ├── feature/125-my-page
+    │    └── feature/126-order
+
 ```
 <br>
 
@@ -56,11 +65,14 @@ hotfix/128-password-bug
 3. 코드 리뷰 후 머지
 
 <br>
+
 ### 배포 준비
 1. `develop`에서 `release/1.0.0` 브랜치 생성
 2. QA 및 테스트 진행
 3. 버그 수정 시 `hotfix/*` 브랜치에서 해결 후 `release/*`로 반영
 4. 테스트 완료 후 `release/1.0.0`을 `main`으로 머지
+
+<br>
 
 ### 긴급 수정
 1. `release/*`에서 `hotfix/128-password-bug` 브랜치 생성
